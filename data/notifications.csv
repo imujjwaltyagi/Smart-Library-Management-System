@@ -1,0 +1,8 @@
+id,message,target_user_id,created_by
+ntf_f000f86c1250,Test global notification - Library will be closed tomorrow,,test_admin
+ntf_9e26be71f175,Test global notification - Library will be closed tomorrow,,test_admin
+ntf_29c2241c0dc8,"Hello ujjwal, please return your books soon",usr_7f42e122cbee,test_admin
+ntf_4bf7e352e624,Test notification from admin,,usr_d94c0c95421a
+ntf_60c8eb5f57e8,hlo everyone,,usr_d94c0c95421a
+ntf_7b6050bc6134,Please return the book you borrowed,,usr_bfb814cc698c
+ntf_69ff2ca2ff2a,Book you asked for is available now,usr_c0a4cd1ae6c4,usr_bfb814cc698c

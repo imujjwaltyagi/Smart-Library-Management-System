@@ -1,0 +1,10 @@
+id,name,email,password,role
+usr_7f42e122cbee,ujjwal,ujj@123.com,ujjwal,STUDENT
+usr_3f7a2e5a56e5,st,dsk,1234567890,STUDENT
+usr_d94c0c95421a,admin,admin@123,1234567890,ADMIN
+usr_531e8f2affce,Ujjwal Tyagi,ujjwaltyagi455@gmail.com,1234567890,STUDENT
+usr_d4aad21e8ae2,Test User,test@example.com,testpass123,STUDENT
+usr_bfb814cc698c,Admin,admin@gmail.com,admin,ADMIN
+usr_c0a4cd1ae6c4,Ujjwal Tyagi,ujjwal@gmail.com,ujjwal,STUDENT
+usr_c99ec2f83f7b,Ujjwal Tyagi,uj@gmail.com,1234567890,STUDENT
+usr_10956c873383,Ujjwal Tyagi,ujjwaltyagi639666@gmail.com,,STUDENT

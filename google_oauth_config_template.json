@@ -1,0 +1,16 @@
+{
+  "client_id": "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
+  "client_secret": "YOUR_GOOGLE_CLIENT_SECRET",
+  "redirect_uri": "http://localhost:8080/callback",
+  "scopes": ["openid", "email", "profile"],
+  "setup_instructions": {
+    "step_1": "Go to Google Cloud Console: https://console.cloud.google.com/",
+    "step_2": "Create a new project or select existing one",
+    "step_3": "Enable Google People API",
+    "step_4": "Go to Credentials and create OAuth 2.0 Client ID",
+    "step_5": "Set authorized redirect URI to: http://localhost:8080/callback",
+    "step_6": "Copy Client ID and Client Secret",
+    "step_7": "Replace YOUR_GOOGLE_CLIENT_ID and YOUR_GOOGLE_CLIENT_SECRET with actual values",
+    "step_8": "Save this file as google_oauth_config.json"
+  }
+}
